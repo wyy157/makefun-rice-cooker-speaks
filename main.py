@@ -9,7 +9,7 @@ whitespace.
 import os
 
 ENTRY = (
-    "Nine years I've kept your rice warm, and you still use the cup I came "
+    "Nine years keeping your rice warm, and you still use the cup I came "
     "with. I'm the only one in this kitchen who reads the instructions."
 )
 
